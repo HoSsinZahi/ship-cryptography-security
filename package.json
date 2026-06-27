@@ -1,0 +1,28 @@
+{
+  "name": "ship-cryptography-security",
+  "version": "1.0.0",
+  "description": "Beginner-friendly Node.js cryptography challenge for jile.school Day 10",
+  "main": "src/solve.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "jest --runInBand",
+    "demo": "node src/solve.js"
+  },
+  "keywords": [
+    "nodejs",
+    "cryptography",
+    "security",
+    "bcryptjs",
+    "jsonwebtoken",
+    "jest"
+  ],
+  "author": "EL HOUSSINE ZAHI",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
